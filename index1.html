@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sneha Kathakiya | Junior QA Engineer</title>
+<meta name="description" content="Portfolio of Sneha Kathakiya, a Junior QA Engineer in Surat doing manual and API testing with Jira and Postman.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>:root{--navy:#0b1426;--navy2:#15264a;--bg:#f3f6fb;--card:#fff;--ink:#16202f;--muted:#586377;--line:#dde3ed;--teal:#0fb5a0;--teal-d:#0a8576;--tealbg:#e0f6f2;--glow:#2fe0c8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.75 "Outfit",system-ui,sans-serif;animation:pagein .5s ease both}
+h1,h2,h3{font-family:"Syne","Outfit",sans-serif;line-height:1.12;margin:0}
+a{color:var(--teal-d)}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.15;transform:scale(.7)}}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(47,224,200,.0),0 0 14px rgba(47,224,200,.25)}50%{box-shadow:0 0 0 4px rgba(47,224,200,.12),0 0 28px rgba(47,224,200,.55)}}
+@keyframes shine{0%{transform:translateX(-120%)}60%,100%{transform:translateX(220%)}}
+.nav{position:sticky;top:0;z-index:10;background:rgba(11,20,38,.94);backdrop-filter:blur(8px)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.9rem;padding-bottom:.9rem;gap:1rem;flex-wrap:wrap}
+.logo{font-family:"Syne",sans-serif;font-weight:800;color:#fff;text-decoration:none;font-size:1.2rem}
+.nav nav{display:flex;flex-wrap:wrap;gap:.2rem}
+.nav nav a{color:#b4c1d6;text-decoration:none;padding:.3rem .8rem;border-radius:99px;font-size:.95rem;transition:background .2s,color .2s}
+.nav nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav nav a.on{color:#06231f;background:var(--teal);font-weight:600}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:5rem 0 6.5rem;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:3.5rem;align-items:center}
+.hero .wrap>*{animation:rise .8s ease both}
+.hero .wrap>*:nth-child(2){animation-delay:.25s}
+.avail{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:.7rem;background:rgba(15,181,160,.16);color:#7ff0de;border:1.5px solid rgba(47,224,200,.6);padding:.45rem 1.1rem .45rem .9rem;border-radius:99px;font-size:.98rem;font-weight:600;margin-bottom:1.5rem;animation:glow 2.2s ease-in-out infinite}
+.avail:after{content:"";position:absolute;top:0;bottom:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 3.2s ease-in-out infinite}
+.dot{position:relative;width:.7rem;height:.7rem;border-radius:50%;background:var(--glow);animation:blink 1s ease-in-out infinite}
+.dot:before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--glow);animation:ring 1.6s ease-out infinite}
+.hero h1{font-size:clamp(2.9rem,7vw,5rem);font-weight:800;letter-spacing:-.02em}
+.hero .role{font-size:1.3rem;color:#7ff0de;margin:.8rem 0 1.3rem;font-weight:500}
+.hero p{color:#c4cfe2;max-width:34rem;margin:0 0 2rem;font-size:1.08rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.primary{background:var(--teal);color:#06231f}
+.btn.primary:hover{background:#2fd0bb}
+.btn.ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.card-h{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:1.6rem}
+.me{display:flex;align-items:center;gap:1rem;margin-bottom:1.3rem;padding-bottom:1.3rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.av{width:3.6rem;height:3.6rem;border-radius:50%;background:var(--teal);color:#06231f;display:grid;place-items:center;font:800 1.3rem "Syne",sans-serif}
+.me b{display:block;font-size:1.08rem}
+.me span{color:#a6b4c9;font-size:.92rem}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.facts li{display:flex;gap:.7rem;color:#dbe4f1}
+.facts li:before{content:"✓";color:var(--glow);font-weight:700}
+.stats{max-width:1040px;margin:-3.2rem auto 0;padding:0 1.5rem;position:relative;animation:rise .8s .5s ease both}
+.stats .row{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 38px rgba(11,20,38,.14);display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:1.4rem 1rem;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{display:block;font:800 2.1rem "Syne",sans-serif;color:var(--teal-d)}
+.stat span{color:var(--muted);font-size:.92rem}
+.page-head{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:3.5rem 0 3.2rem}
+.page-head h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;animation:rise .7s ease both}
+.page-head p{color:#b4c1d6;margin:.7rem 0 0;max-width:36rem;animation:rise .7s .15s ease both}
+.content{padding:3.5rem 0 4.5rem}
+.content>.wrap>*{animation:rise .7s ease both}
+.about{max-width:44rem;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.skill,.edu div,.go{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;transition:transform .25s,box-shadow .25s}
+.skill{border-top:3px solid var(--teal)}
+.skill:hover,.edu div:hover,.go:hover,.project:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(11,20,38,.12)}
+.skill h3{font-size:1.08rem;margin-bottom:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.chips li{font-size:.88rem;background:var(--tealbg);color:#09615a;border-radius:6px;padding:.2rem .65rem;font-weight:500}
+.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.9rem;margin-bottom:1.3rem;transition:transform .25s,box-shadow .25s}
+.project header{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:.4rem}
+.project h2{font-size:1.45rem}
+.tag{font-size:.82rem;font-weight:600;padding:.2rem .75rem;border-radius:99px;background:var(--tealbg);color:#09615a}
+.tools{color:var(--muted);font-size:.95rem;margin:0 0 1rem}
+ul.pts{margin:0;padding-left:1.2rem}
+ul.pts li{margin-bottom:.45rem}
+.tl{border-left:3px solid var(--teal);padding-left:1.9rem;position:relative}
+.tl:before{content:"";position:absolute;left:-.58rem;top:.35rem;width:.95rem;height:.95rem;border-radius:50%;background:var(--teal);border:3px solid var(--bg)}
+.when{color:var(--teal-d);font-weight:600}
+.tl h2{font-size:1.5rem;margin:.2rem 0}
+.co{color:var(--muted);margin:0 0 1rem}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.edu h2{font-size:1.15rem}
+.edu p{margin:.3rem 0 0;color:var(--muted)}
+.go-wrap{padding:4rem 0 0}
+.go-wrap h2{font-size:2rem;margin-bottom:1.5rem}
+.go{display:block;text-decoration:none;color:var(--ink)}
+.go h3{font-size:1.15rem;color:var(--teal-d);margin-bottom:.3rem}
+.go p{margin:0;color:var(--muted);font-size:.96rem}
+.contact-box{max-width:36rem}
+.contact-box .btns{margin-top:1.5rem}
+.contact-box .btn.ghost{border-color:var(--ink);color:var(--ink)}
+.contact-box .btn.ghost:hover{background:rgba(11,20,38,.06)}
+footer{background:var(--navy);color:#8b99b0;text-align:center;padding:1.3rem;font-size:.92rem}
+@media (max-width:800px){
+ .hero{padding:3.5rem 0 5.5rem}
+ .hero .wrap{grid-template-columns:1fr;gap:2.5rem}
+ .stats .row{grid-template-columns:repeat(2,1fr)}
+ .stat:nth-child(2){border-right:0}
+ .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}
+ html{scroll-behavior:auto}
+}
+
+.view[hidden]{display:none}
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--teal),#7ff0de);z-index:50;transition:width .1s}
+.nav{transition:box-shadow .3s,background .3s}
+.nav.sc{box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.hero,.page-head{position:relative;overflow:hidden}
+.hero:before,.page-head:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.2px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap,.page-head .wrap{position:relative;z-index:1}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.o1{width:380px;height:380px;background:rgba(15,181,160,.35);top:-120px;right:-80px;animation:float 9s ease-in-out infinite}
+.o2{width:300px;height:300px;background:rgba(70,110,255,.28);bottom:-140px;left:-60px;animation:float 11s ease-in-out infinite reverse}
+.page-head:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:rgba(15,181,160,.3);filter:blur(70px);top:-140px;right:-60px;animation:float 9s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,28px)}}
+@keyframes bar{to{width:72px}}
+.page-head h1:after{content:"";display:block;height:4px;width:0;background:var(--teal);margin-top:.9rem;border-radius:4px;animation:bar .9s .3s ease forwards}
+@keyframes caret{50%{opacity:0}}
+.typing{font-size:1.1rem;color:#dbe4f1;margin:0 0 1.2rem!important;min-height:1.8rem}
+.typing b{color:var(--glow);font-weight:600}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--glow);margin-left:2px;vertical-align:-.15em;animation:caret .9s steps(1) infinite}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
+.rv.in{opacity:1;transform:none}
+.content>.wrap>.rv,.about p.rv{animation:none}
+.project{border-left:4px solid var(--teal)}
+.project.rv.in:hover,.skill.rv.in:hover,.go.rv.in:hover,.edu .rv.in:hover{transform:translateY(-6px)}
+.btn.primary{box-shadow:0 0 0 0 rgba(47,224,200,.5);animation:glowbtn 2.6s ease-in-out infinite}
+@keyframes glowbtn{50%{box-shadow:0 0 0 8px rgba(47,224,200,0)}}
+.chips li{transition:background .2s,color .2s,transform .2s}
+.chips li:hover{background:var(--teal);color:#06231f;transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.orb,.page-head:after{animation:none}.page-head h1:after{width:72px}}
+.logo{display:flex;align-items:center;gap:.7rem}.lt{font-size:1.05rem;color:#dbe4f1;font-weight:700}
+.sh{fill:rgba(15,181,160,.18);stroke:#2fe0c8;stroke-width:2;stroke-linejoin:round}.ck{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30;animation:draw .8s .4s ease forwards}.shield{filter:drop-shadow(0 0 6px rgba(47,224,200,.55));transition:transform .3s}.logo:hover .shield{transform:scale(1.12)}.logo:hover .ck{animation:draw .8s ease forwards}@keyframes draw{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
+.lt{font-size:.84rem;line-height:1.3;max-width:15.5rem;letter-spacing:.01em}.lt i{font-style:normal;color:var(--glow);margin:0 .2rem}
+.term{display:flex;align-items:center;gap:.65rem;background:rgba(255,255,255,.06);border:1px solid rgba(47,224,200,.35);padding:.45rem .95rem;border-radius:10px;font:500 .9rem "JetBrains Mono",ui-monospace,monospace;color:#e6fffb;min-width:13.5rem;transition:border-color .3s,box-shadow .3s}
+.logo:hover .term{border-color:var(--glow);box-shadow:0 0 18px rgba(47,224,200,.35)}
+.dots{display:flex;gap:.3rem}.dots i{width:.55rem;height:.55rem;border-radius:50%;background:#ff6b63}.dots i:nth-child(2){background:#ffc14d}.dots i:nth-child(3){background:#34d399}
+.pr{color:var(--glow);font-weight:700}.term b{font-weight:500;white-space:nowrap}
+@media (max-width:520px){.dots{display:none}.term{min-width:0}}
+.quote{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500}
+.page-head .quote{font-size:1.25rem;color:#7ff0de;margin:1.3rem 0 0;max-width:38rem;border-left:3px solid var(--teal);padding-left:1rem;animation:rise .7s .3s ease both}
+.qh{font-size:1.55rem;line-height:1.5;color:var(--ink);text-align:center;margin:0 auto 3.2rem;max-width:40rem}
+@media (max-width:600px){.qh{font-size:1.3rem}}
+.ic{width:3.3rem;height:3.3rem;border-radius:12px;background:rgba(47,224,200,.12);border:1px solid rgba(47,224,200,.35);display:grid;place-items:center;flex:none}
+.card-h .ck{animation:draw .8s .8s ease forwards}
+.tl-row{margin-top:1.3rem!important;padding-top:1.2rem!important;border-top:1px solid rgba(255,255,255,.14)!important}
+.card-h .chips li{background:rgba(47,224,200,.14);color:#7ff0de}
+.card-h .chips li:hover{background:var(--teal);color:#06231f}
+.nav .wrap{justify-content:center}
+.nav .wrap{position:relative}
+.nav nav{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:.3rem;gap:0;box-shadow:inset 0 0 20px rgba(47,224,200,.06)}
+.nav nav a{position:relative;z-index:1}
+.nav nav a:hover{background:transparent;color:#fff;text-shadow:0 0 12px rgba(47,224,200,.8)}
+.nav nav a.on{background:transparent;color:#06231f;text-shadow:none}
+.slider{position:absolute;top:0;left:0;width:0;height:0;background:var(--teal);border-radius:99px;box-shadow:0 0 20px rgba(47,224,200,.55);transition:transform .45s cubic-bezier(.3,.8,.3,1),width .45s cubic-bezier(.3,.8,.3,1),height .3s;z-index:0}
+.nav:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--teal),#7ff0de,var(--teal),transparent);background-size:200% 100%;animation:flow 4s linear infinite}
+@keyframes flow{to{background-position:200% 0}}
+.hire{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);padding:.5rem 1.2rem;border-radius:99px;border:1.5px solid var(--glow);color:var(--glow);text-decoration:none;font-weight:600;font-size:.95rem;animation:glowbtn 2.6s ease-in-out infinite;transition:background .25s,color .25s}
+.hire:hover{background:var(--glow);color:#06231f}
+@media (max-width:1150px){.hire{display:none}}
+</style></head>
+<body><div class="progress" id="pg"></div><header class="nav" id="nv"><div class="wrap"><nav aria-label="Main"><span class="slider" id="sl"></span><a href="#home" data-n="home">Home</a><a href="#about" data-n="about">About</a><a href="#skills" data-n="skills">Skills</a><a href="#projects" data-n="projects">Projects</a><a href="#experience" data-n="experience">Experience</a><a href="#education" data-n="education">Education</a><a href="#contact" data-n="contact">Contact</a></nav><a class="hire" href="#contact">Hire me</a></div></header>
+<main>
+<section class="view" id="v-home" hidden><div class="hero"><span class="orb o1"></span><span class="orb o2"></span><div class="wrap"><div>
+<span class="avail"><span class="dot"></span>Open to Junior QA roles in Surat</span>
+<h1>Sneha Kathakiya</h1><p class="role">Junior QA Engineer | Manual &amp; API Testing</p>
+<p class="typing">I do <b id="typed"></b><span class="caret"></span></p>
+<p>I test web applications and REST APIs and write bug reports that developers can reproduce on the first try. I bring 1.5 years of QA/QC experience, hands-on Jira and Postman skills, and a careful eye for detail.</p>
+<div class="btns"><a class="btn primary" href="D:\sneha portfolio\Website\Sneha_Kathakiya_QA_Engineer (1).pdf" download>Download resume</a><a class="btn ghost" href="#contact">Contact me</a><a class="btn ghost" href="#projects">See projects</a></div></div>
+<div class="card-h"><div class="me"><div class="ic"><svg viewBox="0 0 32 36" width="24" height="27" aria-hidden="true"><path class="sh" d="M16 2 4 6.5v9.2c0 8.3 5.1 15.4 12 18.3 6.9-2.9 12-10 12-18.3V6.5z"/><path class="ck" d="M10 18.5l4.2 4.2L22.5 13"/></svg></div><div><b>Core strengths</b><span>What I do every day as a tester</span></div></div>
+<ul class="facts"><li>Functional, smoke, sanity and regression testing</li><li>API testing in Postman with positive and negative cases</li><li>Defect reports in Jira with clear steps and evidence</li><li>Cross-browser and responsive UI checks</li></ul><ul class="chips tl-row" aria-label="Tools"><li>Jira</li><li>Postman</li><li>SQL basics</li><li>Google Sheets</li><li>Browser DevTools</li></ul></div></div></div>
+<div class="stats"><div class="row"><div class="stat"><b data-to="1.5" data-dec="1" data-suf=" yrs">1.5 yrs</b><span>QA/QC experience</span></div><div class="stat"><b data-to="2">2</b><span>Testing projects</span></div><div class="stat"><b data-to="5">5</b><span>HTTP methods tested</span></div><div class="stat"><b>Jira</b><span>+ Postman</span></div></div></div>
+<div class="go-wrap"><div class="wrap"><p class="quote qh">“Good software is not built by chance. It is tested into trust.”</p><h2>Explore my work</h2><div class="grid">
+<a class="go" href="#about"><h3>About</h3><p>My background and how I moved from hardware QA to software testing.</p></a>
+<a class="go" href="#skills"><h3>Skills</h3><p>Testing methods, tools and documentation I use.</p></a>
+<a class="go" href="#projects"><h3>Projects</h3><p>An e-commerce web app and a REST API testing project.</p></a>
+<a class="go" href="#experience"><h3>Experience</h3><p>QA/QC &amp; Testing Engineer, Jul 2024 – Feb 2026.</p></a>
+<a class="go" href="#education"><h3>Education</h3><p>B.Tech in progress, Diploma in Computer Engineering.</p></a>
+<a class="go" href="#contact"><h3>Contact</h3><p>Email, LinkedIn and resume download.</p></a></div></div></div>
+<div style="height:4.5rem"></div></section>
+<section class="view" id="v-about" hidden><div class="page-head"><div class="wrap"><h1>About me</h1><p>From hardware quality checks to software testing.</p><p class="quote">“I look for what breaks, so users never have to.”</p></div></div><div class="content"><div class="wrap"><div class="about"><p>I started in QA/QC on electronics and IoT products, where I checked products against requirements, logged defects and retested after rework. I now apply the same careful habits to software: I write test cases, run functional, smoke, sanity and regression tests, and report defects in Jira with clear steps.</p>
+<p>I hold a Diploma in Computer Engineering and I am studying B.Tech in Electronics &amp; Communication Engineering at Bhagwan Mahavir University, Surat.</p>
+<p>I am looking for a Junior QA Engineer role in Surat.</p></div></div></div></section>
+<section class="view" id="v-skills" hidden><div class="page-head"><div class="wrap"><h1>Skills</h1><p>The tools and methods I use to find bugs early.</p><p class="quote">“Sharp tools find small bugs before they become big problems.”</p></div></div><div class="content"><div class="wrap"><div class="grid"><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Software testing</h2><ul class="chips"><li>Manual testing</li><li>Functional</li><li>Regression</li><li>Smoke</li><li>Sanity</li><li>UI</li><li>Integration</li><li>Cross-browser</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Test documentation</h2><ul class="chips"><li>Test scenarios</li><li>Test case design</li><li>Test execution</li><li>Defect reporting</li><li>Bug life cycle</li><li>Test reports</li><li>Test data</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Bug tracking</h2><ul class="chips"><li>Jira</li><li>ClickUp</li><li>Trello</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">API and database</h2><ul class="chips"><li>Postman</li><li>REST APIs</li><li>HTTP methods</li><li>Status codes</li><li>SQL basics</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Web basics</h2><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript fundamentals</li><li>Browser DevTools</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Fundamentals</h2><ul class="chips"><li>SDLC</li><li>STLC</li><li>Agile/Scrum</li><li>Severity vs. priority</li><li>Root cause analysis</li><li>Defect retesting</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Electronics and IoT testing</h2><ul class="chips"><li>Functional validation</li><li>PCB inspection</li><li>Assembly inspection</li><li>Electrical testing</li><li>Troubleshooting</li><li>Rework verification</li></ul></div><div class="skill"><h2 style="font-size:1.08rem;margin-bottom:.8rem">Documentation tools</h2><ul class="chips"><li>Microsoft Excel</li><li>Google Sheets</li><li>Quality checklists</li><li>Test records</li></ul></div></div></div></div></section>
+<section class="view" id="v-projects" hidden><div class="page-head"><div class="wrap"><h1>Projects</h1><p>Hands-on testing work, from test cases to bug reports.</p><p class="quote">“Every clear bug report is a step toward a better product.”</p></div></div><div class="content"><div class="wrap"><article class="project"><header><h2>Fiesta Clothes: e-commerce web app</h2><span class="tag">Manual QA</span></header><p class="tools">Tools: Jira, Google Sheets</p><ul class="pts"><li>Read the requirements and user stories, then wrote and ran test cases for login, registration, product search, filters, cart and checkout.</li><li>Ran functional, smoke, sanity and regression tests against expected behaviour.</li><li>Checked layouts and functionality across browsers and on desktop and mobile screens.</li><li>Reported defects with reproduction steps, expected and actual results, severity, priority and screenshots.</li><li>Tracked testing tasks and defect fixes in Jira, and kept pass/fail results in Google Sheets.</li></ul></article><article class="project"><header><h2>User and Product REST APIs</h2><span class="tag">API testing</span></header><p class="tools">Tools: Postman, Excel</p><ul class="pts"><li>Tested endpoints with GET, POST, PUT, PATCH and DELETE, and compared how PUT and PATCH behave.</li><li>Used query and path parameters, request headers, JSON bodies and basic authentication.</li><li>Checked status codes, response bodies and headers against expected results.</li><li>Wrote positive and negative scenarios, including invalid inputs and missing required fields.</li><li>Recorded actual responses and test results, and documented unexpected behaviour for follow-up.</li></ul></article></div></div></section>
+<section class="view" id="v-experience" hidden><div class="page-head"><div class="wrap"><h1>Experience</h1><p>1.5 years of hands-on QA/QC and testing.</p><p class="quote">“Quality is built into every step, not checked at the end.”</p></div></div><div class="content"><div class="wrap"><div class="tl"><div class="when">Jul 2024 – Feb 2026</div><h2>QA/QC &amp; Testing Engineer</h2><p class="co">Memighty Invention Pvt. Ltd.</p><ul class="pts"><li>Ran functional tests and quality inspections to check product performance against requirements.</li><li>Found, documented and investigated defects, and supported troubleshooting and corrective actions.</li><li>Retested after rework to confirm that issues were fixed.</li><li>Kept test records, inspection reports, quality checklists and defect documentation.</li><li>Worked with production and engineering teams to communicate defects and track fixes.</li><li>Supported root cause analysis of recurring issues and verified product quality before dispatch.</li></ul></div></div></div></section>
+<section class="view" id="v-education" hidden><div class="page-head"><div class="wrap"><h1>Education</h1><p>Where I studied.</p><p class="quote">“Learning never stops, because every project is a new test case.”</p></div></div><div class="content"><div class="wrap"><div class="edu"><div><h2>B.Tech, Electronics &amp; Communication Engineering</h2><p>Bhagwan Mahavir University, Surat</p><p>2026 – present · Expected graduation 2029</p></div><div><h2>Diploma in Computer Engineering</h2><p>Government Polytechnic for Girls, Surat</p><p>2021 – 2024</p></div></div></div></div></section>
+<section class="view" id="v-contact" hidden><div class="page-head"><div class="wrap"><h1>Let's work together</h1><p>Open to Junior QA Engineer roles in Surat.</p><p class="quote">“Let’s make your next release a bug-free one.”</p></div></div><div class="content"><div class="wrap"><div class="contact-box"><p>I am looking for a Junior QA Engineer role in Surat. Send me an email, connect on LinkedIn or download my resume.</p><div class="btns"><a class="btn primary" href="mailto:snehakathakiya@gmail.com">snehakathakiya@gmail.com</a><a class="btn ghost" href="https://linkedin.com/in/sneha-kathakiya-404ba52b2">LinkedIn</a><a class="btn ghost" href="Sneha_Kathakiya_QA_Engineer.pdf" download>Download resume</a></div></div></div></div></section>
+</main>
+<footer>Sneha Kathakiya · Junior QA Engineer · Surat, Gujarat</footer>
+<script>
+(function(){
+  var views=document.querySelectorAll(".view"),links=document.querySelectorAll(".nav nav a"),
+  titles={home:"Junior QA Engineer",about:"About",skills:"Skills",projects:"Projects",experience:"Experience",education:"Education",contact:"Contact"};
+  function show(){
+    var id=(location.hash||"#home").slice(1); if(!titles[id]) id="home";
+    views.forEach(function(v){v.hidden=(v.id!=="v-"+id)});
+    links.forEach(function(a){var on=a.dataset.n===id;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+    document.title=titles[id]+" | Sneha Kathakiya";
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",show);show();
+})();
+</script><script>
+(function(){
+var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+document.querySelectorAll(".skill,.project,.edu>div,.go,.about p,.tl,.contact-box,.stat").forEach(function(e){e.classList.add("rv")});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var t=x.target;t.classList.add("in");io.unobserve(t);setTimeout(function(){t.style.transitionDelay="0ms"},1100)}})},{threshold:.1});
+function count(el){var to=+el.dataset.to,dec=+el.dataset.dec||0,suf=el.dataset.suf||"";
+ if(reduce){el.textContent=to.toFixed(dec)+suf;return}
+ var t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1300,1),e=1-Math.pow(1-p,3);el.textContent=(to*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(f)}
+ requestAnimationFrame(f)}
+function prep(){
+ var v=document.querySelector(".view:not([hidden])");if(!v)return;
+ v.querySelectorAll(".rv").forEach(function(e,i){e.classList.remove("in");e.style.transitionDelay=(Math.min(i,8)*80)+"ms";io.observe(e)});
+ v.querySelectorAll("[data-to]").forEach(count);
+}
+prep();window.addEventListener("hashchange",prep);
+var words=["manual testing.","API testing in Postman.","bug reports in Jira.","regression and smoke tests.","cross-browser checks."],wi=0,ci=0,del=false,el=document.getElementById("typed");
+function tick(){var w=words[wi];el.textContent=w.slice(0,ci);
+ if(reduce){el.textContent=words[0];return}
+ if(!del&&ci<w.length){ci++;setTimeout(tick,70)}
+ else if(!del){del=true;setTimeout(tick,1500)}
+ else if(ci>0){ci--;setTimeout(tick,30)}
+ else{del=false;wi=(wi+1)%words.length;setTimeout(tick,350)}}
+tick();
+var pg=document.getElementById("pg"),nv=document.getElementById("nv");
+function sc(){var m=document.documentElement.scrollHeight-innerHeight;pg.style.width=(m>0?scrollY/m*100:0)+"%";nv.classList.toggle("sc",scrollY>10)}
+addEventListener("scroll",sc,{passive:true});sc();
+})();
+</script>
+<script>
+(function(){
+var nav=document.querySelector(".nav nav"),sl=document.getElementById("sl");
+function place(){var a=nav.querySelector("a.on");if(!a)return;
+ sl.style.width=a.offsetWidth+"px";sl.style.height=a.offsetHeight+"px";
+ sl.style.transform="translate("+a.offsetLeft+"px,"+a.offsetTop+"px)"}
+place();addEventListener("hashchange",place);addEventListener("resize",place);addEventListener("load",place);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(place);
+})();
+</script>
+</body></html>
