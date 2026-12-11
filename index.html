@@ -172,6 +172,41 @@ footer{background:var(--navy);color:#8b99b0;text-align:center;padding:1.3rem;fon
 .hire{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);padding:.5rem 1.2rem;border-radius:99px;border:1.5px solid var(--glow);color:var(--glow);text-decoration:none;font-weight:600;font-size:.95rem;animation:glowbtn 2.6s ease-in-out infinite;transition:background .25s,color .25s}
 .hire:hover{background:var(--glow);color:#06231f}
 @media (max-width:1150px){.hire{display:none}}
+
+/* ===== Mobile fit fixes ===== */
+html,body{overflow-x:hidden;max-width:100%}
+.hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.hero .wrap>*,.card-h,.about,.project,.tl,.skill,.go,.edu>div,.contact-box{min-width:0}
+.hero h1,.page-head h1,.hero p,.hero .role,.btn,.project h2,.tl h2,.edu h2{overflow-wrap:anywhere}
+.grid,.edu{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.nav nav{max-width:100%}
+
+@media (max-width:800px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+ .wrap{padding:0 1.1rem}
+ .stats{padding:0 1.1rem}
+ .hero{padding:2.5rem 0 5rem}
+ .hero h1{font-size:clamp(1.8rem,9vw,2.8rem)}
+ .hero .role{font-size:1.1rem}
+ .hero p{font-size:1rem}
+ .typing{font-size:1rem}
+ .page-head{padding:2.5rem 0 2.4rem}
+ .page-head h1{font-size:clamp(1.8rem,8.5vw,2.4rem)}
+ .page-head .quote{font-size:1.1rem}
+ .content{padding:2.5rem 0 3.5rem}
+ .card-h{padding:1.2rem}
+ .project{padding:1.3rem}
+ .project h2{font-size:1.2rem}
+ .tl{padding-left:1.4rem}
+ .tl h2{font-size:1.3rem}
+ .btn{padding:.7rem 1.1rem;font-size:.95rem}
+ .nav nav a{padding:.3rem .65rem;font-size:.88rem}
+ .stat{padding:1.1rem .6rem}
+ .stat b{font-size:1.7rem}
+ .go-wrap h2{font-size:1.6rem}
+}
 </style></head>
 <body><div class="progress" id="pg"></div><header class="nav" id="nv"><div class="wrap"><nav aria-label="Main"><span class="slider" id="sl"></span><a href="#home" data-n="home">Home</a><a href="#about" data-n="about">About</a><a href="#skills" data-n="skills">Skills</a><a href="#projects" data-n="projects">Projects</a><a href="#experience" data-n="experience">Experience</a><a href="#education" data-n="education">Education</a><a href="#contact" data-n="contact">Contact</a></nav><a class="hire" href="#contact">Hire me</a></div></header>
 <main>
